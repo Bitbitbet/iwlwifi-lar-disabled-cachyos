@@ -2,9 +2,9 @@
 pkgname=iwlwifi-lar-disabled-cachyos
 
 _pkgbase=linux-cachyos
-_kver=7.3.5
-_kernel_pkgrel=2
-_cachyos_src_pkgrel=2
+_kver=7.3.6
+_kernel_pkgrel=3
+_cachyos_src_pkgrel=3
 
 _kernelpkgver="${_kver}-${_kernel_pkgrel}"
 _kernelrelease="${_kernelpkgver}-cachyos"
@@ -41,7 +41,7 @@ source=(
   '0006-iwlwifi-lar_disable-activate-unii1-in-fw.patch'
   'iwlwifi-lar.conf'
 )
-sha256sums=('bb22ad99e1042fae883bab71366f8339367b74c045004fe92ad4923339092e07'
+sha256sums=('e82ccb70388414378ccb559fb6aa5bea525127c89ceb01b75d4b3ab960049893'
             'da2ab52ccdef2b93088c9e0c56bc1c166bf748d021b529cb2af2ff6c5d9e85cc'
             '1ddec120797ae6707e2c61928412e6a14f012a3df1811299ee2ff07e88143ccb'
             '4ffe1142ba2cb9de04be2af54561c8789dafc91d2a4264dda8ded8bf40d3e347'
